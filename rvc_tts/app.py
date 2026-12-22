@@ -19,7 +19,7 @@ from rvc_tts.modules.models import (
     SynthesizerTrnMs768NSFsid_nono,
 )
 from rvc_tts.rmvpe import RMVPE
-from rvc_tts.vc_infer_pipeline import VC
+from rvc_tts.infer.pipeline import VC
 
 logging.getLogger("fairseq").setLevel(logging.WARNING)
 logging.getLogger("numba").setLevel(logging.WARNING)
